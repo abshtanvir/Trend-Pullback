@@ -1,0 +1,38 @@
+[tool.poetry]
+name = "crypto-futures-bot"
+version = "0.1.0"
+description = "Production-grade crypto futures trading bot backend"
+authors = ["Antigravity <antigravity@example.com>"]
+
+[tool.poetry.dependencies]
+python = "^3.12"
+fastapi = "^0.109.0"
+uvicorn = "^0.27.0"
+pydantic = "^2.6.0"
+pydantic-settings = "^2.1.0"
+sqlalchemy = "^2.0.25"
+alembic = "^1.13.1"
+asyncpg = ">=0.30.0"
+celery = "^5.3.6"
+redis = "^5.0.1"
+pandas = "^2.2.0"
+pandas-ta = "*"
+binance-futures-connector = "*"
+python-dotenv = "^1.0.1"
+httpx = "^0.26.0"
+tenacity = "^8.2.3"
+greenlet = "^3.0.3"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.0.0"
+pytest-asyncio = "^0.23.5"
+black = "^24.1.1"
+isort = "^5.13.2"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]

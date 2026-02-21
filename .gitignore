@@ -1,0 +1,13 @@
+.venv/
+node_modules/
+__pycache__/
+*.pyc
+.env
+.pytest_cache/
+app/db/trading_bot.db
+frontend/.next/
+redis-*/
+postgresql-*/
+*.tar.gz
+Miniconda*.sh
+*.log

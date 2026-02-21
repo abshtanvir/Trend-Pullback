@@ -1,0 +1,246 @@
+2026-02-20 22:30:00.839 CET [84701] LOG:  starting PostgreSQL 15.11 on aarch64-apple-darwin25.3.0, compiled by Apple clang version 17.0.0 (clang-1700.0.13.5), 64-bit
+2026-02-20 22:30:00.841 CET [84701] LOG:  listening on IPv6 address "::1", port 5432
+2026-02-20 22:30:00.841 CET [84701] LOG:  listening on IPv4 address "127.0.0.1", port 5432
+2026-02-20 22:30:00.841 CET [84701] LOG:  listening on Unix socket "/tmp/.s.PGSQL.5432"
+2026-02-20 22:30:00.843 CET [84704] LOG:  database system was shut down at 2026-02-20 22:29:59 CET
+2026-02-20 22:30:00.845 CET [84701] LOG:  database system is ready to accept connections
+2026-02-20 22:35:00.844 CET [84702] LOG:  checkpoint starting: time
+2026-02-20 22:36:32.244 CET [84702] LOG:  checkpoint complete: wrote 907 buffers (5.5%); 0 WAL file(s) added, 0 removed, 0 recycled; write=91.386 s, sync=0.011 s, total=91.401 s; sync files=308, longest=0.001 s, average=0.001 s; distance=4075 kB, estimate=4075 kB
+2026-02-20 22:40:04.741 CET [87473] ERROR:  index "ix_decision_events_cycle_id" does not exist
+2026-02-20 22:40:04.741 CET [87473] STATEMENT:  
+	DROP INDEX ix_decision_events_cycle_id
+2026-02-20 22:40:16.564 CET [87759] ERROR:  index "ix_decision_events_cycle_id" does not exist
+2026-02-20 22:40:16.564 CET [87759] STATEMENT:  
+	DROP INDEX ix_decision_events_cycle_id
+2026-02-20 22:40:58.406 CET [88062] ERROR:  relation "decision_events" does not exist
+2026-02-20 22:40:58.406 CET [88062] STATEMENT:  ALTER TABLE decision_events ADD COLUMN ema200 FLOAT
+2026-02-20 22:45:00.251 CET [84702] LOG:  checkpoint starting: time
+2026-02-20 22:45:12.020 CET [84702] LOG:  checkpoint complete: wrote 117 buffers (0.7%); 0 WAL file(s) added, 0 removed, 0 recycled; write=11.764 s, sync=0.004 s, total=11.770 s; sync files=114, longest=0.001 s, average=0.001 s; distance=465 kB, estimate=3714 kB
+2026-02-20 22:50:00.022 CET [84702] LOG:  checkpoint starting: time
+2026-02-20 22:50:01.035 CET [84702] LOG:  checkpoint complete: wrote 10 buffers (0.1%); 0 WAL file(s) added, 0 removed, 0 recycled; write=1.011 s, sync=0.001 s, total=1.014 s; sync files=8, longest=0.001 s, average=0.001 s; distance=15 kB, estimate=3344 kB
+2026-02-20 22:55:00.036 CET [84702] LOG:  checkpoint starting: time
+2026-02-20 22:55:01.052 CET [84702] LOG:  checkpoint complete: wrote 11 buffers (0.1%); 0 WAL file(s) added, 0 removed, 0 recycled; write=1.013 s, sync=0.001 s, total=1.016 s; sync files=7, longest=0.001 s, average=0.001 s; distance=16 kB, estimate=3011 kB
+2026-02-21 13:55:00.370 CET [84702] LOG:  checkpoint starting: time
+2026-02-21 13:55:05.841 CET [84702] LOG:  checkpoint complete: wrote 55 buffers (0.3%); 0 WAL file(s) added, 0 removed, 0 recycled; write=5.466 s, sync=0.003 s, total=5.471 s; sync files=37, longest=0.001 s, average=0.001 s; distance=51 kB, estimate=2715 kB
+2026-02-21 14:00:00.842 CET [84702] LOG:  checkpoint starting: time
+2026-02-21 14:00:03.785 CET [84702] LOG:  checkpoint complete: wrote 30 buffers (0.2%); 0 WAL file(s) added, 0 removed, 0 recycled; write=2.941 s, sync=0.002 s, total=2.944 s; sync files=14, longest=0.001 s, average=0.001 s; distance=136 kB, estimate=2457 kB
+2026-02-21 14:05:00.787 CET [84702] LOG:  checkpoint starting: time
+2026-02-21 14:05:03.033 CET [84702] LOG:  checkpoint complete: wrote 23 buffers (0.1%); 0 WAL file(s) added, 0 removed, 0 recycled; write=2.245 s, sync=0.001 s, total=2.247 s; sync files=13, longest=0.001 s, average=0.001 s; distance=143 kB, estimate=2226 kB
+2026-02-21 14:10:00.035 CET [84702] LOG:  checkpoint starting: time
+2026-02-21 14:10:03.195 CET [84702] LOG:  checkpoint complete: wrote 32 buffers (0.2%); 0 WAL file(s) added, 0 removed, 0 recycled; write=3.157 s, sync=0.002 s, total=3.161 s; sync files=14, longest=0.001 s, average=0.001 s; distance=173 kB, estimate=2021 kB
+2026-02-21 14:15:00.198 CET [84702] LOG:  checkpoint starting: time
+2026-02-21 14:15:04.657 CET [84702] LOG:  checkpoint complete: wrote 45 buffers (0.3%); 0 WAL file(s) added, 0 removed, 0 recycled; write=4.457 s, sync=0.001 s, total=4.460 s; sync files=14, longest=0.001 s, average=0.001 s; distance=204 kB, estimate=1839 kB
+2026-02-21 14:20:00.659 CET [84702] LOG:  checkpoint starting: time
+2026-02-21 14:20:01.686 CET [84702] LOG:  checkpoint complete: wrote 11 buffers (0.1%); 0 WAL file(s) added, 0 removed, 0 recycled; write=1.021 s, sync=0.002 s, total=1.028 s; sync files=9, longest=0.001 s, average=0.001 s; distance=29 kB, estimate=1658 kB
+2026-02-21 16:10:00.711 CET [84702] LOG:  checkpoint starting: time
+2026-02-21 16:10:01.939 CET [84702] LOG:  checkpoint complete: wrote 13 buffers (0.1%); 0 WAL file(s) added, 0 removed, 0 recycled; write=1.221 s, sync=0.001 s, total=1.228 s; sync files=10, longest=0.001 s, average=0.001 s; distance=40 kB, estimate=1496 kB
+2026-02-21 16:15:00.940 CET [84702] LOG:  checkpoint starting: time
+2026-02-21 16:15:05.525 CET [84702] LOG:  checkpoint complete: wrote 46 buffers (0.3%); 0 WAL file(s) added, 0 removed, 0 recycled; write=4.578 s, sync=0.003 s, total=4.586 s; sync files=21, longest=0.001 s, average=0.001 s; distance=183 kB, estimate=1365 kB
+2026-02-21 16:20:00.527 CET [84702] LOG:  checkpoint starting: time
+2026-02-21 16:20:04.312 CET [84702] LOG:  checkpoint complete: wrote 38 buffers (0.2%); 0 WAL file(s) added, 0 removed, 0 recycled; write=3.778 s, sync=0.003 s, total=3.786 s; sync files=13, longest=0.001 s, average=0.001 s; distance=198 kB, estimate=1248 kB
+2026-02-21 16:25:00.313 CET [84702] LOG:  checkpoint starting: time
+2026-02-21 16:25:03.564 CET [84702] LOG:  checkpoint complete: wrote 33 buffers (0.2%); 0 WAL file(s) added, 0 removed, 0 recycled; write=3.246 s, sync=0.003 s, total=3.252 s; sync files=13, longest=0.001 s, average=0.001 s; distance=143 kB, estimate=1138 kB
+2026-02-21 16:30:00.565 CET [84702] LOG:  checkpoint starting: time
+2026-02-21 16:30:04.735 CET [84702] LOG:  checkpoint complete: wrote 42 buffers (0.3%); 0 WAL file(s) added, 0 removed, 0 recycled; write=4.166 s, sync=0.002 s, total=4.171 s; sync files=11, longest=0.001 s, average=0.001 s; distance=191 kB, estimate=1043 kB
+2026-02-21 16:35:00.736 CET [84702] LOG:  checkpoint starting: time
+2026-02-21 16:35:04.398 CET [84702] LOG:  checkpoint complete: wrote 37 buffers (0.2%); 0 WAL file(s) added, 0 removed, 0 recycled; write=3.654 s, sync=0.003 s, total=3.662 s; sync files=11, longest=0.001 s, average=0.001 s; distance=184 kB, estimate=957 kB
+2026-02-21 16:40:00.399 CET [84702] LOG:  checkpoint starting: time
+2026-02-21 16:40:02.229 CET [84702] LOG:  checkpoint complete: wrote 19 buffers (0.1%); 0 WAL file(s) added, 0 removed, 0 recycled; write=1.825 s, sync=0.002 s, total=1.831 s; sync files=9, longest=0.001 s, average=0.001 s; distance=121 kB, estimate=874 kB
+2026-02-21 16:45:00.231 CET [84702] LOG:  checkpoint starting: time
+2026-02-21 16:45:04.291 CET [84702] LOG:  checkpoint complete: wrote 41 buffers (0.3%); 0 WAL file(s) added, 0 removed, 0 recycled; write=4.056 s, sync=0.002 s, total=4.061 s; sync files=13, longest=0.001 s, average=0.001 s; distance=204 kB, estimate=807 kB
+2026-02-21 16:50:00.292 CET [84702] LOG:  checkpoint starting: time
+2026-02-21 16:50:04.463 CET [84702] LOG:  checkpoint complete: wrote 42 buffers (0.3%); 0 WAL file(s) added, 0 removed, 0 recycled; write=4.164 s, sync=0.003 s, total=4.171 s; sync files=12, longest=0.001 s, average=0.001 s; distance=229 kB, estimate=749 kB
+2026-02-21 16:55:00.464 CET [84702] LOG:  checkpoint starting: time
+2026-02-21 16:55:10.603 CET [84702] LOG:  checkpoint complete: wrote 101 buffers (0.6%); 0 WAL file(s) added, 0 removed, 0 recycled; write=10.132 s, sync=0.002 s, total=10.140 s; sync files=11, longest=0.001 s, average=0.001 s; distance=175 kB, estimate=691 kB
+2026-02-21 17:00:00.605 CET [84702] LOG:  checkpoint starting: time
+2026-02-21 17:00:05.589 CET [84702] LOG:  checkpoint complete: wrote 51 buffers (0.3%); 0 WAL file(s) added, 0 removed, 0 recycled; write=4.979 s, sync=0.003 s, total=4.985 s; sync files=15, longest=0.001 s, average=0.001 s; distance=238 kB, estimate=646 kB
+2026-02-21 17:05:00.590 CET [84702] LOG:  checkpoint starting: time
+2026-02-21 17:05:02.953 CET [84702] LOG:  checkpoint complete: wrote 24 buffers (0.1%); 0 WAL file(s) added, 0 removed, 0 recycled; write=2.356 s, sync=0.002 s, total=2.363 s; sync files=9, longest=0.001 s, average=0.001 s; distance=142 kB, estimate=596 kB
+2026-02-21 17:10:00.954 CET [84702] LOG:  checkpoint starting: time
+2026-02-21 17:10:07.298 CET [84702] LOG:  checkpoint complete: wrote 63 buffers (0.4%); 1 WAL file(s) added, 0 removed, 0 recycled; write=6.327 s, sync=0.002 s, total=6.345 s; sync files=14, longest=0.001 s, average=0.001 s; distance=297 kB, estimate=566 kB
+2026-02-21 17:15:00.299 CET [84702] LOG:  checkpoint starting: time
+2026-02-21 17:15:03.269 CET [84702] LOG:  checkpoint complete: wrote 30 buffers (0.2%); 0 WAL file(s) added, 0 removed, 0 recycled; write=2.963 s, sync=0.002 s, total=2.970 s; sync files=11, longest=0.001 s, average=0.001 s; distance=146 kB, estimate=524 kB
+2026-02-21 17:20:00.272 CET [84702] LOG:  checkpoint starting: time
+2026-02-21 17:20:03.033 CET [84702] LOG:  checkpoint complete: wrote 28 buffers (0.2%); 0 WAL file(s) added, 0 removed, 0 recycled; write=2.756 s, sync=0.002 s, total=2.762 s; sync files=10, longest=0.001 s, average=0.001 s; distance=158 kB, estimate=487 kB
+2026-02-21 17:25:00.037 CET [84702] LOG:  checkpoint starting: time
+2026-02-21 17:25:06.957 CET [84702] LOG:  checkpoint complete: wrote 69 buffers (0.4%); 0 WAL file(s) added, 0 removed, 0 recycled; write=6.912 s, sync=0.004 s, total=6.921 s; sync files=28, longest=0.001 s, average=0.001 s; distance=212 kB, estimate=460 kB
+2026-02-21 17:30:00.958 CET [84702] LOG:  checkpoint starting: time
+2026-02-21 17:30:03.807 CET [84702] LOG:  checkpoint complete: wrote 29 buffers (0.2%); 0 WAL file(s) added, 0 removed, 0 recycled; write=2.843 s, sync=0.002 s, total=2.850 s; sync files=9, longest=0.001 s, average=0.001 s; distance=167 kB, estimate=431 kB
+2026-02-21 17:35:00.808 CET [84702] LOG:  checkpoint starting: time
+2026-02-21 17:35:05.689 CET [84702] LOG:  checkpoint complete: wrote 49 buffers (0.3%); 0 WAL file(s) added, 0 removed, 0 recycled; write=4.872 s, sync=0.002 s, total=4.881 s; sync files=12, longest=0.001 s, average=0.001 s; distance=221 kB, estimate=410 kB
+2026-02-21 17:40:00.690 CET [84702] LOG:  checkpoint starting: time
+2026-02-21 17:40:03.147 CET [84702] LOG:  checkpoint complete: wrote 25 buffers (0.2%); 0 WAL file(s) added, 0 removed, 0 recycled; write=2.451 s, sync=0.002 s, total=2.457 s; sync files=9, longest=0.001 s, average=0.001 s; distance=161 kB, estimate=385 kB
+2026-02-21 17:45:00.149 CET [84702] LOG:  checkpoint starting: time
+2026-02-21 17:45:02.913 CET [84702] LOG:  checkpoint complete: wrote 28 buffers (0.2%); 0 WAL file(s) added, 0 removed, 0 recycled; write=2.756 s, sync=0.002 s, total=2.764 s; sync files=9, longest=0.001 s, average=0.001 s; distance=174 kB, estimate=364 kB
+2026-02-21 17:50:00.914 CET [84702] LOG:  checkpoint starting: time
+2026-02-21 17:50:06.848 CET [84702] LOG:  checkpoint complete: wrote 59 buffers (0.4%); 0 WAL file(s) added, 0 removed, 0 recycled; write=5.927 s, sync=0.003 s, total=5.935 s; sync files=12, longest=0.001 s, average=0.001 s; distance=262 kB, estimate=353 kB
+2026-02-21 17:55:00.851 CET [84702] LOG:  checkpoint starting: time
+2026-02-21 17:55:03.823 CET [84702] LOG:  checkpoint complete: wrote 30 buffers (0.2%); 0 WAL file(s) added, 0 removed, 0 recycled; write=2.965 s, sync=0.002 s, total=2.972 s; sync files=9, longest=0.001 s, average=0.001 s; distance=174 kB, estimate=335 kB
+2026-02-21 18:00:00.823 CET [84702] LOG:  checkpoint starting: time
+2026-02-21 18:00:03.892 CET [84702] LOG:  checkpoint complete: wrote 31 buffers (0.2%); 0 WAL file(s) added, 0 removed, 0 recycled; write=3.063 s, sync=0.002 s, total=3.069 s; sync files=9, longest=0.001 s, average=0.001 s; distance=178 kB, estimate=320 kB
+2026-02-21 18:05:00.894 CET [84702] LOG:  checkpoint starting: time
+2026-02-21 18:05:06.917 CET [84702] LOG:  checkpoint complete: wrote 60 buffers (0.4%); 0 WAL file(s) added, 0 removed, 0 recycled; write=6.016 s, sync=0.003 s, total=6.024 s; sync files=12, longest=0.001 s, average=0.001 s; distance=279 kB, estimate=316 kB
+2026-02-21 18:10:00.918 CET [84702] LOG:  checkpoint starting: time
+2026-02-21 18:10:03.784 CET [84702] LOG:  checkpoint complete: wrote 29 buffers (0.2%); 0 WAL file(s) added, 0 removed, 0 recycled; write=2.858 s, sync=0.002 s, total=2.867 s; sync files=9, longest=0.001 s, average=0.001 s; distance=195 kB, estimate=304 kB
+2026-02-21 18:15:00.786 CET [84702] LOG:  checkpoint starting: time
+2026-02-21 18:15:04.374 CET [84702] LOG:  checkpoint complete: wrote 36 buffers (0.2%); 0 WAL file(s) added, 0 removed, 0 recycled; write=3.581 s, sync=0.002 s, total=3.588 s; sync files=9, longest=0.001 s, average=0.001 s; distance=208 kB, estimate=294 kB
+2026-02-21 18:20:00.375 CET [84702] LOG:  checkpoint starting: time
+2026-02-21 18:20:14.058 CET [84702] LOG:  checkpoint complete: wrote 135 buffers (0.8%); 0 WAL file(s) added, 0 removed, 0 recycled; write=13.676 s, sync=0.002 s, total=13.683 s; sync files=11, longest=0.001 s, average=0.001 s; distance=238 kB, estimate=288 kB
+2026-02-21 18:25:00.060 CET [84702] LOG:  checkpoint starting: time
+2026-02-21 18:25:05.072 CET [84702] LOG:  checkpoint complete: wrote 50 buffers (0.3%); 0 WAL file(s) added, 0 removed, 0 recycled; write=5.006 s, sync=0.003 s, total=5.012 s; sync files=13, longest=0.001 s, average=0.001 s; distance=285 kB, estimate=288 kB
+2026-02-21 18:30:00.073 CET [84702] LOG:  checkpoint starting: time
+2026-02-21 18:30:03.660 CET [84702] LOG:  checkpoint complete: wrote 36 buffers (0.2%); 0 WAL file(s) added, 0 removed, 0 recycled; write=3.582 s, sync=0.002 s, total=3.587 s; sync files=9, longest=0.001 s, average=0.001 s; distance=230 kB, estimate=282 kB
+2026-02-21 18:35:00.663 CET [84702] LOG:  checkpoint starting: time
+2026-02-21 18:35:04.640 CET [84702] LOG:  checkpoint complete: wrote 40 buffers (0.2%); 0 WAL file(s) added, 0 removed, 0 recycled; write=3.973 s, sync=0.002 s, total=3.977 s; sync files=9, longest=0.001 s, average=0.001 s; distance=216 kB, estimate=276 kB
+2026-02-21 18:40:00.642 CET [84702] LOG:  checkpoint starting: time
+2026-02-21 18:40:05.450 CET [84702] LOG:  checkpoint complete: wrote 48 buffers (0.3%); 0 WAL file(s) added, 0 removed, 0 recycled; write=4.801 s, sync=0.003 s, total=4.809 s; sync files=24, longest=0.001 s, average=0.001 s; distance=201 kB, estimate=268 kB
+2026-02-21 18:45:00.451 CET [84702] LOG:  checkpoint starting: time
+2026-02-21 18:45:07.386 CET [84702] LOG:  checkpoint complete: wrote 69 buffers (0.4%); 0 WAL file(s) added, 0 removed, 1 recycled; write=6.928 s, sync=0.002 s, total=6.935 s; sync files=12, longest=0.001 s, average=0.001 s; distance=293 kB, estimate=293 kB
+2026-02-21 18:50:00.387 CET [84702] LOG:  checkpoint starting: time
+2026-02-21 18:50:03.860 CET [84702] LOG:  checkpoint complete: wrote 35 buffers (0.2%); 0 WAL file(s) added, 0 removed, 0 recycled; write=3.469 s, sync=0.002 s, total=3.474 s; sync files=9, longest=0.001 s, average=0.001 s; distance=221 kB, estimate=286 kB
+2026-02-21 18:55:00.862 CET [84702] LOG:  checkpoint starting: time
+2026-02-21 18:55:04.954 CET [84702] LOG:  checkpoint complete: wrote 42 buffers (0.3%); 0 WAL file(s) added, 0 removed, 0 recycled; write=4.087 s, sync=0.002 s, total=4.092 s; sync files=9, longest=0.001 s, average=0.001 s; distance=220 kB, estimate=280 kB
+2026-02-21 19:00:00.957 CET [84702] LOG:  checkpoint starting: time
+2026-02-21 19:00:04.741 CET [84702] LOG:  checkpoint complete: wrote 38 buffers (0.2%); 0 WAL file(s) added, 0 removed, 0 recycled; write=3.777 s, sync=0.002 s, total=3.785 s; sync files=9, longest=0.001 s, average=0.001 s; distance=222 kB, estimate=274 kB
+2026-02-21 19:05:00.744 CET [84702] LOG:  checkpoint starting: time
+2026-02-21 19:05:07.893 CET [84702] LOG:  checkpoint complete: wrote 71 buffers (0.4%); 0 WAL file(s) added, 0 removed, 0 recycled; write=7.142 s, sync=0.002 s, total=7.150 s; sync files=11, longest=0.001 s, average=0.001 s; distance=304 kB, estimate=304 kB
+2026-02-21 19:10:00.894 CET [84702] LOG:  checkpoint starting: time
+2026-02-21 19:10:04.574 CET [84702] LOG:  checkpoint complete: wrote 37 buffers (0.2%); 0 WAL file(s) added, 0 removed, 0 recycled; write=3.672 s, sync=0.002 s, total=3.680 s; sync files=9, longest=0.001 s, average=0.001 s; distance=238 kB, estimate=298 kB
+2026-02-21 19:15:00.576 CET [84702] LOG:  checkpoint starting: time
+2026-02-21 19:15:05.079 CET [84702] LOG:  checkpoint complete: wrote 45 buffers (0.3%); 0 WAL file(s) added, 0 removed, 0 recycled; write=4.496 s, sync=0.002 s, total=4.504 s; sync files=9, longest=0.001 s, average=0.001 s; distance=245 kB, estimate=293 kB
+2026-02-21 19:20:00.081 CET [84702] LOG:  checkpoint starting: time
+2026-02-21 19:20:03.869 CET [84702] LOG:  checkpoint complete: wrote 38 buffers (0.2%); 0 WAL file(s) added, 0 removed, 0 recycled; write=3.782 s, sync=0.002 s, total=3.788 s; sync files=9, longest=0.001 s, average=0.001 s; distance=231 kB, estimate=286 kB
+2026-02-21 19:25:00.871 CET [84702] LOG:  checkpoint starting: time
+2026-02-21 19:25:04.971 CET [84702] LOG:  checkpoint complete: wrote 41 buffers (0.3%); 0 WAL file(s) added, 0 removed, 0 recycled; write=4.092 s, sync=0.003 s, total=4.100 s; sync files=9, longest=0.002 s, average=0.001 s; distance=242 kB, estimate=282 kB
+2026-02-21 19:30:00.973 CET [84702] LOG:  checkpoint starting: time
+2026-02-21 19:30:08.941 CET [84702] LOG:  checkpoint complete: wrote 79 buffers (0.5%); 0 WAL file(s) added, 0 removed, 0 recycled; write=7.962 s, sync=0.002 s, total=7.969 s; sync files=15, longest=0.001 s, average=0.001 s; distance=293 kB, estimate=293 kB
+2026-02-21 19:35:00.944 CET [84702] LOG:  checkpoint starting: time
+2026-02-21 19:35:05.343 CET [84702] LOG:  checkpoint complete: wrote 44 buffers (0.3%); 0 WAL file(s) added, 0 removed, 0 recycled; write=4.392 s, sync=0.002 s, total=4.400 s; sync files=9, longest=0.001 s, average=0.001 s; distance=236 kB, estimate=287 kB
+2026-02-21 19:40:00.344 CET [84702] LOG:  checkpoint starting: time
+2026-02-21 19:40:04.125 CET [84702] LOG:  checkpoint complete: wrote 38 buffers (0.2%); 0 WAL file(s) added, 0 removed, 0 recycled; write=3.775 s, sync=0.001 s, total=3.782 s; sync files=9, longest=0.001 s, average=0.001 s; distance=227 kB, estimate=281 kB
+2026-02-21 19:45:00.128 CET [84702] LOG:  checkpoint starting: time
+2026-02-21 19:45:04.316 CET [84702] LOG:  checkpoint complete: wrote 42 buffers (0.3%); 0 WAL file(s) added, 0 removed, 0 recycled; write=4.184 s, sync=0.002 s, total=4.188 s; sync files=9, longest=0.001 s, average=0.001 s; distance=248 kB, estimate=278 kB
+2026-02-21 19:50:00.318 CET [84702] LOG:  checkpoint starting: time
+2026-02-21 19:50:04.206 CET [84702] LOG:  checkpoint complete: wrote 39 buffers (0.2%); 0 WAL file(s) added, 0 removed, 0 recycled; write=3.881 s, sync=0.002 s, total=3.888 s; sync files=9, longest=0.001 s, average=0.001 s; distance=237 kB, estimate=274 kB
+2026-02-21 19:55:00.207 CET [84702] LOG:  checkpoint starting: time
+2026-02-21 19:55:09.404 CET [84702] LOG:  checkpoint complete: wrote 91 buffers (0.6%); 0 WAL file(s) added, 0 removed, 0 recycled; write=9.190 s, sync=0.002 s, total=9.198 s; sync files=15, longest=0.001 s, average=0.001 s; distance=334 kB, estimate=334 kB
+2026-02-21 20:00:00.407 CET [84702] LOG:  checkpoint starting: time
+2026-02-21 20:00:04.906 CET [84702] LOG:  checkpoint complete: wrote 45 buffers (0.3%); 0 WAL file(s) added, 0 removed, 0 recycled; write=4.490 s, sync=0.002 s, total=4.500 s; sync files=9, longest=0.001 s, average=0.001 s; distance=258 kB, estimate=326 kB
+2026-02-21 20:05:00.906 CET [84702] LOG:  checkpoint starting: time
+2026-02-21 20:05:18.032 CET [84702] LOG:  checkpoint complete: wrote 169 buffers (1.0%); 0 WAL file(s) added, 0 removed, 0 recycled; write=17.120 s, sync=0.002 s, total=17.126 s; sync files=11, longest=0.001 s, average=0.001 s; distance=349 kB, estimate=349 kB
+2026-02-21 20:10:00.036 CET [84702] LOG:  checkpoint starting: time
+2026-02-21 20:10:06.160 CET [84702] LOG:  checkpoint complete: wrote 61 buffers (0.4%); 0 WAL file(s) added, 0 removed, 0 recycled; write=6.118 s, sync=0.002 s, total=6.124 s; sync files=10, longest=0.001 s, average=0.001 s; distance=333 kB, estimate=347 kB
+2026-02-21 20:15:00.161 CET [84702] LOG:  checkpoint starting: time
+2026-02-21 20:15:05.272 CET [84702] LOG:  checkpoint complete: wrote 51 buffers (0.3%); 0 WAL file(s) added, 0 removed, 0 recycled; write=5.104 s, sync=0.002 s, total=5.111 s; sync files=9, longest=0.001 s, average=0.001 s; distance=262 kB, estimate=339 kB
+2026-02-21 20:20:00.273 CET [84702] LOG:  checkpoint starting: time
+2026-02-21 20:20:09.066 CET [84702] LOG:  checkpoint complete: wrote 87 buffers (0.5%); 0 WAL file(s) added, 0 removed, 0 recycled; write=8.786 s, sync=0.002 s, total=8.793 s; sync files=16, longest=0.001 s, average=0.001 s; distance=355 kB, estimate=355 kB
+2026-02-21 20:25:00.068 CET [84702] LOG:  checkpoint starting: time
+2026-02-21 20:25:04.568 CET [84702] LOG:  checkpoint complete: wrote 45 buffers (0.3%); 0 WAL file(s) added, 0 removed, 0 recycled; write=4.492 s, sync=0.002 s, total=4.501 s; sync files=9, longest=0.001 s, average=0.001 s; distance=248 kB, estimate=344 kB
+2026-02-21 20:30:00.570 CET [84702] LOG:  checkpoint starting: time
+2026-02-21 20:30:05.077 CET [84702] LOG:  checkpoint complete: wrote 45 buffers (0.3%); 0 WAL file(s) added, 0 removed, 0 recycled; write=4.499 s, sync=0.002 s, total=4.507 s; sync files=9, longest=0.001 s, average=0.001 s; distance=277 kB, estimate=338 kB
+2026-02-21 20:35:00.078 CET [84702] LOG:  checkpoint starting: time
+2026-02-21 20:35:05.356 CET [84702] LOG:  checkpoint complete: wrote 53 buffers (0.3%); 0 WAL file(s) added, 0 removed, 0 recycled; write=5.272 s, sync=0.002 s, total=5.278 s; sync files=9, longest=0.001 s, average=0.001 s; distance=296 kB, estimate=334 kB
+2026-02-21 20:40:00.358 CET [84702] LOG:  checkpoint starting: time
+2026-02-21 20:40:05.121 CET [84702] LOG:  checkpoint complete: wrote 48 buffers (0.3%); 0 WAL file(s) added, 0 removed, 0 recycled; write=4.760 s, sync=0.002 s, total=4.764 s; sync files=9, longest=0.001 s, average=0.001 s; distance=263 kB, estimate=326 kB
+2026-02-21 20:45:00.123 CET [84702] LOG:  checkpoint starting: time
+2026-02-21 20:45:04.591 CET [84702] LOG:  checkpoint complete: wrote 46 buffers (0.3%); 0 WAL file(s) added, 0 removed, 0 recycled; write=4.463 s, sync=0.002 s, total=4.468 s; sync files=9, longest=0.001 s, average=0.001 s; distance=263 kB, estimate=320 kB
+2026-02-21 20:50:00.591 CET [84702] LOG:  checkpoint starting: time
+2026-02-21 20:50:10.119 CET [84702] LOG:  checkpoint complete: wrote 95 buffers (0.6%); 0 WAL file(s) added, 0 removed, 0 recycled; write=9.524 s, sync=0.002 s, total=9.528 s; sync files=14, longest=0.001 s, average=0.001 s; distance=376 kB, estimate=376 kB
+2026-02-21 20:55:00.120 CET [84702] LOG:  checkpoint starting: time
+2026-02-21 20:55:05.297 CET [84702] LOG:  checkpoint complete: wrote 52 buffers (0.3%); 0 WAL file(s) added, 0 removed, 0 recycled; write=5.170 s, sync=0.002 s, total=5.177 s; sync files=10, longest=0.001 s, average=0.001 s; distance=291 kB, estimate=367 kB
+2026-02-21 21:00:00.299 CET [84702] LOG:  checkpoint starting: time
+2026-02-21 21:00:05.781 CET [84702] LOG:  checkpoint complete: wrote 55 buffers (0.3%); 0 WAL file(s) added, 0 removed, 0 recycled; write=5.477 s, sync=0.002 s, total=5.483 s; sync files=9, longest=0.001 s, average=0.001 s; distance=305 kB, estimate=361 kB
+2026-02-21 21:05:00.783 CET [84702] LOG:  checkpoint starting: time
+2026-02-21 21:05:05.661 CET [84702] LOG:  checkpoint complete: wrote 49 buffers (0.3%); 0 WAL file(s) added, 0 removed, 0 recycled; write=4.872 s, sync=0.002 s, total=4.879 s; sync files=9, longest=0.001 s, average=0.001 s; distance=275 kB, estimate=353 kB
+2026-02-21 21:10:00.662 CET [84702] LOG:  checkpoint starting: time
+2026-02-21 21:10:05.633 CET [84702] LOG:  checkpoint complete: wrote 50 buffers (0.3%); 0 WAL file(s) added, 0 removed, 0 recycled; write=4.964 s, sync=0.001 s, total=4.971 s; sync files=9, longest=0.001 s, average=0.001 s; distance=290 kB, estimate=346 kB
+2026-02-21 21:15:00.634 CET [84702] LOG:  checkpoint starting: time
+2026-02-21 21:15:05.916 CET [84702] LOG:  checkpoint complete: wrote 53 buffers (0.3%); 0 WAL file(s) added, 0 removed, 0 recycled; write=5.276 s, sync=0.002 s, total=5.283 s; sync files=9, longest=0.001 s, average=0.001 s; distance=287 kB, estimate=340 kB
+2026-02-21 21:20:00.917 CET [84702] LOG:  checkpoint starting: time
+2026-02-21 21:20:07.109 CET [84702] LOG:  checkpoint complete: wrote 62 buffers (0.4%); 0 WAL file(s) added, 0 removed, 0 recycled; write=6.185 s, sync=0.003 s, total=6.192 s; sync files=11, longest=0.001 s, average=0.001 s; distance=295 kB, estimate=336 kB
+2026-02-21 21:25:00.109 CET [84702] LOG:  checkpoint starting: time
+2026-02-21 21:25:10.455 CET [84702] LOG:  checkpoint complete: wrote 103 buffers (0.6%); 0 WAL file(s) added, 0 removed, 0 recycled; write=10.340 s, sync=0.002 s, total=10.346 s; sync files=15, longest=0.001 s, average=0.001 s; distance=370 kB, estimate=370 kB
+2026-02-21 21:30:00.456 CET [84702] LOG:  checkpoint starting: time
+2026-02-21 21:30:05.325 CET [84702] LOG:  checkpoint complete: wrote 49 buffers (0.3%); 0 WAL file(s) added, 0 removed, 0 recycled; write=4.862 s, sync=0.002 s, total=4.869 s; sync files=9, longest=0.001 s, average=0.001 s; distance=266 kB, estimate=360 kB
+2026-02-21 21:35:00.326 CET [84702] LOG:  checkpoint starting: time
+2026-02-21 21:35:06.008 CET [84702] LOG:  checkpoint complete: wrote 57 buffers (0.3%); 0 WAL file(s) added, 0 removed, 0 recycled; write=5.674 s, sync=0.002 s, total=5.682 s; sync files=9, longest=0.001 s, average=0.001 s; distance=302 kB, estimate=354 kB
+2026-02-21 21:40:00.009 CET [84702] LOG:  checkpoint starting: time
+2026-02-21 21:40:05.291 CET [84702] LOG:  checkpoint complete: wrote 53 buffers (0.3%); 0 WAL file(s) added, 0 removed, 0 recycled; write=5.275 s, sync=0.002 s, total=5.283 s; sync files=9, longest=0.001 s, average=0.001 s; distance=299 kB, estimate=348 kB
+2026-02-21 21:45:00.293 CET [84702] LOG:  checkpoint starting: time
+2026-02-21 21:45:05.564 CET [84702] LOG:  checkpoint complete: wrote 53 buffers (0.3%); 0 WAL file(s) added, 0 removed, 0 recycled; write=5.266 s, sync=0.001 s, total=5.272 s; sync files=9, longest=0.001 s, average=0.001 s; distance=308 kB, estimate=344 kB
+2026-02-21 21:50:00.565 CET [84702] LOG:  checkpoint starting: time
+2026-02-21 21:50:08.473 CET [84702] LOG:  checkpoint complete: wrote 79 buffers (0.5%); 0 WAL file(s) added, 0 removed, 0 recycled; write=7.904 s, sync=0.002 s, total=7.909 s; sync files=25, longest=0.001 s, average=0.001 s; distance=324 kB, estimate=342 kB
+2026-02-21 21:55:00.475 CET [84702] LOG:  checkpoint starting: time
+2026-02-21 21:55:06.060 CET [84702] LOG:  checkpoint complete: wrote 56 buffers (0.3%); 0 WAL file(s) added, 0 removed, 0 recycled; write=5.578 s, sync=0.002 s, total=5.585 s; sync files=9, longest=0.001 s, average=0.001 s; distance=305 kB, estimate=339 kB
+2026-02-21 22:00:00.061 CET [84702] LOG:  checkpoint starting: time
+2026-02-21 22:00:05.631 CET [84702] LOG:  checkpoint complete: wrote 56 buffers (0.3%); 0 WAL file(s) added, 0 removed, 0 recycled; write=5.565 s, sync=0.002 s, total=5.570 s; sync files=9, longest=0.001 s, average=0.001 s; distance=300 kB, estimate=335 kB
+2026-02-21 22:05:00.632 CET [84702] LOG:  checkpoint starting: time
+2026-02-21 22:05:10.869 CET [84702] LOG:  checkpoint complete: wrote 102 buffers (0.6%); 0 WAL file(s) added, 0 removed, 0 recycled; write=10.232 s, sync=0.002 s, total=10.238 s; sync files=12, longest=0.001 s, average=0.001 s; distance=378 kB, estimate=378 kB
+2026-02-21 22:10:00.871 CET [84702] LOG:  checkpoint starting: time
+2026-02-21 22:10:05.947 CET [84702] LOG:  checkpoint complete: wrote 51 buffers (0.3%); 0 WAL file(s) added, 0 removed, 0 recycled; write=5.071 s, sync=0.002 s, total=5.077 s; sync files=9, longest=0.001 s, average=0.001 s; distance=291 kB, estimate=370 kB
+2026-02-21 22:15:00.949 CET [84702] LOG:  checkpoint starting: time
+2026-02-21 22:15:06.948 CET [84702] LOG:  checkpoint complete: wrote 60 buffers (0.4%); 0 WAL file(s) added, 0 removed, 0 recycled; write=5.992 s, sync=0.002 s, total=6.000 s; sync files=9, longest=0.001 s, average=0.001 s; distance=328 kB, estimate=365 kB
+2026-02-21 22:20:00.949 CET [84702] LOG:  checkpoint starting: time
+2026-02-21 22:20:22.731 CET [84702] LOG:  checkpoint complete: wrote 216 buffers (1.3%); 0 WAL file(s) added, 0 removed, 0 recycled; write=21.777 s, sync=0.001 s, total=21.782 s; sync files=11, longest=0.001 s, average=0.001 s; distance=404 kB, estimate=404 kB
+2026-02-21 22:25:00.732 CET [84702] LOG:  checkpoint starting: time
+2026-02-21 22:25:07.434 CET [84702] LOG:  checkpoint complete: wrote 67 buffers (0.4%); 0 WAL file(s) added, 0 removed, 0 recycled; write=6.697 s, sync=0.002 s, total=6.702 s; sync files=11, longest=0.001 s, average=0.001 s; distance=365 kB, estimate=400 kB
+2026-02-21 22:30:00.435 CET [84702] LOG:  checkpoint starting: time
+2026-02-21 22:30:05.919 CET [84702] LOG:  checkpoint complete: wrote 55 buffers (0.3%); 0 WAL file(s) added, 0 removed, 0 recycled; write=5.477 s, sync=0.002 s, total=5.485 s; sync files=9, longest=0.001 s, average=0.001 s; distance=320 kB, estimate=392 kB
+2026-02-21 22:35:00.921 CET [84702] LOG:  checkpoint starting: time
+2026-02-21 22:35:07.935 CET [84702] LOG:  checkpoint complete: wrote 70 buffers (0.4%); 0 WAL file(s) added, 0 removed, 0 recycled; write=7.007 s, sync=0.002 s, total=7.015 s; sync files=24, longest=0.001 s, average=0.001 s; distance=327 kB, estimate=386 kB
+2026-02-21 22:40:00.936 CET [84702] LOG:  checkpoint starting: time
+2026-02-21 22:40:06.618 CET [84702] LOG:  checkpoint complete: wrote 58 buffers (0.4%); 0 WAL file(s) added, 0 removed, 0 recycled; write=5.676 s, sync=0.002 s, total=5.682 s; sync files=9, longest=0.001 s, average=0.001 s; distance=334 kB, estimate=381 kB
+2026-02-21 22:45:00.619 CET [84702] LOG:  checkpoint starting: time
+2026-02-21 22:45:11.373 CET [84702] LOG:  checkpoint complete: wrote 107 buffers (0.7%); 0 WAL file(s) added, 0 removed, 0 recycled; write=10.747 s, sync=0.002 s, total=10.754 s; sync files=12, longest=0.001 s, average=0.001 s; distance=408 kB, estimate=408 kB
+2026-02-21 22:50:00.374 CET [84702] LOG:  checkpoint starting: time
+2026-02-21 22:50:05.440 CET [84702] LOG:  checkpoint complete: wrote 51 buffers (0.3%); 0 WAL file(s) added, 0 removed, 0 recycled; write=5.061 s, sync=0.002 s, total=5.066 s; sync files=9, longest=0.001 s, average=0.001 s; distance=311 kB, estimate=399 kB
+2026-02-21 22:55:00.442 CET [84702] LOG:  checkpoint starting: time
+2026-02-21 22:55:05.818 CET [84702] LOG:  checkpoint complete: wrote 54 buffers (0.3%); 0 WAL file(s) added, 0 removed, 0 recycled; write=5.370 s, sync=0.002 s, total=5.377 s; sync files=9, longest=0.001 s, average=0.001 s; distance=345 kB, estimate=393 kB
+2026-02-21 23:00:00.819 CET [84702] LOG:  checkpoint starting: time
+2026-02-21 23:00:07.421 CET [84702] LOG:  checkpoint complete: wrote 66 buffers (0.4%); 0 WAL file(s) added, 0 removed, 0 recycled; write=6.595 s, sync=0.002 s, total=6.602 s; sync files=9, longest=0.001 s, average=0.001 s; distance=375 kB, estimate=391 kB
+2026-02-21 23:05:00.423 CET [84702] LOG:  checkpoint starting: time
+2026-02-21 23:05:06.612 CET [84702] LOG:  checkpoint complete: wrote 62 buffers (0.4%); 0 WAL file(s) added, 0 removed, 0 recycled; write=6.183 s, sync=0.002 s, total=6.190 s; sync files=9, longest=0.001 s, average=0.001 s; distance=334 kB, estimate=386 kB
+2026-02-21 23:10:00.614 CET [84702] LOG:  checkpoint starting: time
+2026-02-21 23:10:05.788 CET [84702] LOG:  checkpoint complete: wrote 52 buffers (0.3%); 0 WAL file(s) added, 0 removed, 0 recycled; write=5.168 s, sync=0.002 s, total=5.175 s; sync files=9, longest=0.001 s, average=0.001 s; distance=302 kB, estimate=377 kB
+2026-02-21 23:15:00.789 CET [84702] LOG:  checkpoint starting: time
+2026-02-21 23:15:06.171 CET [84702] LOG:  checkpoint complete: wrote 54 buffers (0.3%); 0 WAL file(s) added, 0 removed, 0 recycled; write=5.375 s, sync=0.002 s, total=5.382 s; sync files=9, longest=0.001 s, average=0.001 s; distance=327 kB, estimate=372 kB
+2026-02-21 23:20:00.172 CET [84702] LOG:  checkpoint starting: time
+2026-02-21 23:20:06.865 CET [84702] LOG:  checkpoint complete: wrote 67 buffers (0.4%); 0 WAL file(s) added, 0 removed, 1 recycled; write=6.687 s, sync=0.002 s, total=6.693 s; sync files=9, longest=0.001 s, average=0.001 s; distance=373 kB, estimate=373 kB
+2026-02-21 23:25:00.867 CET [84702] LOG:  checkpoint starting: time
+2026-02-21 23:25:06.381 CET [84702] LOG:  checkpoint complete: wrote 55 buffers (0.3%); 0 WAL file(s) added, 0 removed, 0 recycled; write=5.509 s, sync=0.002 s, total=5.514 s; sync files=9, longest=0.001 s, average=0.001 s; distance=326 kB, estimate=368 kB
+2026-02-21 23:30:00.383 CET [84702] LOG:  checkpoint starting: time
+2026-02-21 23:30:11.831 CET [84702] LOG:  checkpoint complete: wrote 114 buffers (0.7%); 0 WAL file(s) added, 0 removed, 0 recycled; write=11.445 s, sync=0.002 s, total=11.449 s; sync files=13, longest=0.001 s, average=0.001 s; distance=411 kB, estimate=411 kB
+2026-02-21 23:35:00.832 CET [84702] LOG:  checkpoint starting: time
+2026-02-21 23:35:06.006 CET [84702] LOG:  checkpoint complete: wrote 52 buffers (0.3%); 0 WAL file(s) added, 0 removed, 0 recycled; write=5.169 s, sync=0.002 s, total=5.174 s; sync files=9, longest=0.001 s, average=0.001 s; distance=318 kB, estimate=401 kB
+2026-02-21 23:40:00.007 CET [84702] LOG:  checkpoint starting: time
+2026-02-21 23:40:06.140 CET [84702] LOG:  checkpoint complete: wrote 61 buffers (0.4%); 0 WAL file(s) added, 0 removed, 0 recycled; write=6.127 s, sync=0.002 s, total=6.134 s; sync files=9, longest=0.001 s, average=0.001 s; distance=354 kB, estimate=397 kB
+2026-02-21 23:45:00.141 CET [84702] LOG:  checkpoint starting: time
+2026-02-21 23:45:06.637 CET [84702] LOG:  checkpoint complete: wrote 65 buffers (0.4%); 0 WAL file(s) added, 0 removed, 0 recycled; write=6.491 s, sync=0.002 s, total=6.496 s; sync files=16, longest=0.001 s, average=0.001 s; distance=355 kB, estimate=393 kB
+2026-02-21 23:50:00.638 CET [84702] LOG:  checkpoint starting: time
+2026-02-21 23:50:06.833 CET [84702] LOG:  checkpoint complete: wrote 62 buffers (0.4%); 0 WAL file(s) added, 0 removed, 0 recycled; write=6.191 s, sync=0.002 s, total=6.196 s; sync files=9, longest=0.001 s, average=0.001 s; distance=370 kB, estimate=390 kB
+2026-02-21 23:55:00.834 CET [84702] LOG:  checkpoint starting: time
+2026-02-21 23:55:06.721 CET [84702] LOG:  checkpoint complete: wrote 59 buffers (0.4%); 0 WAL file(s) added, 0 removed, 0 recycled; write=5.883 s, sync=0.002 s, total=5.887 s; sync files=9, longest=0.001 s, average=0.001 s; distance=352 kB, estimate=386 kB
+2026-02-22 00:00:00.722 CET [84702] LOG:  checkpoint starting: time
+2026-02-22 00:00:07.238 CET [84702] LOG:  checkpoint complete: wrote 65 buffers (0.4%); 0 WAL file(s) added, 0 removed, 0 recycled; write=6.512 s, sync=0.001 s, total=6.517 s; sync files=9, longest=0.001 s, average=0.001 s; distance=379 kB, estimate=386 kB
+2026-02-22 00:05:00.240 CET [84702] LOG:  checkpoint starting: time
+2026-02-22 00:05:06.428 CET [84702] LOG:  checkpoint complete: wrote 62 buffers (0.4%); 0 WAL file(s) added, 0 removed, 0 recycled; write=6.183 s, sync=0.002 s, total=6.188 s; sync files=9, longest=0.001 s, average=0.001 s; distance=359 kB, estimate=383 kB
+2026-02-22 00:10:00.429 CET [84702] LOG:  checkpoint starting: time
+2026-02-22 00:10:08.656 CET [84702] LOG:  checkpoint complete: wrote 82 buffers (0.5%); 0 WAL file(s) added, 0 removed, 0 recycled; write=8.221 s, sync=0.003 s, total=8.227 s; sync files=18, longest=0.001 s, average=0.001 s; distance=386 kB, estimate=386 kB
+2026-02-22 00:15:00.657 CET [84702] LOG:  checkpoint starting: time
+2026-02-22 00:15:06.939 CET [84702] LOG:  checkpoint complete: wrote 63 buffers (0.4%); 0 WAL file(s) added, 0 removed, 0 recycled; write=6.278 s, sync=0.001 s, total=6.282 s; sync files=9, longest=0.001 s, average=0.001 s; distance=355 kB, estimate=383 kB
+2026-02-22 00:20:00.946 CET [84702] LOG:  checkpoint starting: time
+2026-02-22 00:20:14.656 CET [84702] LOG:  checkpoint complete: wrote 136 buffers (0.8%); 0 WAL file(s) added, 0 removed, 0 recycled; write=13.694 s, sync=0.002 s, total=13.714 s; sync files=15, longest=0.001 s, average=0.001 s; distance=447 kB, estimate=447 kB
+2026-02-22 00:25:00.657 CET [84702] LOG:  checkpoint starting: time
+2026-02-22 00:25:07.146 CET [84702] LOG:  checkpoint complete: wrote 65 buffers (0.4%); 0 WAL file(s) added, 0 removed, 0 recycled; write=6.484 s, sync=0.002 s, total=6.489 s; sync files=9, longest=0.001 s, average=0.001 s; distance=368 kB, estimate=439 kB
+2026-02-22 00:30:00.147 CET [84702] LOG:  checkpoint starting: time
+2026-02-22 00:30:06.136 CET [84702] LOG:  checkpoint complete: wrote 60 buffers (0.4%); 0 WAL file(s) added, 0 removed, 0 recycled; write=5.982 s, sync=0.002 s, total=5.989 s; sync files=9, longest=0.001 s, average=0.001 s; distance=355 kB, estimate=430 kB
+2026-02-22 00:35:00.137 CET [84702] LOG:  checkpoint starting: time
+2026-02-22 00:35:07.762 CET [84702] LOG:  checkpoint complete: wrote 77 buffers (0.5%); 0 WAL file(s) added, 0 removed, 0 recycled; write=7.618 s, sync=0.002 s, total=7.625 s; sync files=21, longest=0.001 s, average=0.001 s; distance=383 kB, estimate=426 kB
+2026-02-22 00:40:00.763 CET [84702] LOG:  checkpoint starting: time
+2026-02-22 00:40:07.054 CET [84702] LOG:  checkpoint complete: wrote 63 buffers (0.4%); 0 WAL file(s) added, 0 removed, 0 recycled; write=6.286 s, sync=0.002 s, total=6.292 s; sync files=9, longest=0.001 s, average=0.001 s; distance=339 kB, estimate=417 kB
+2026-02-22 00:45:00.056 CET [84702] LOG:  checkpoint starting: time
+2026-02-22 00:45:06.140 CET [84702] LOG:  checkpoint complete: wrote 61 buffers (0.4%); 0 WAL file(s) added, 0 removed, 0 recycled; write=6.081 s, sync=0.001 s, total=6.085 s; sync files=9, longest=0.001 s, average=0.001 s; distance=358 kB, estimate=411 kB
+2026-02-22 00:50:00.142 CET [84702] LOG:  checkpoint starting: time
+2026-02-22 00:50:06.132 CET [84702] LOG:  checkpoint complete: wrote 60 buffers (0.4%); 0 WAL file(s) added, 0 removed, 0 recycled; write=5.985 s, sync=0.002 s, total=5.991 s; sync files=9, longest=0.001 s, average=0.001 s; distance=365 kB, estimate=407 kB
+2026-02-22 00:55:00.134 CET [84702] LOG:  checkpoint starting: time
+2026-02-22 00:55:25.920 CET [84702] LOG:  checkpoint complete: wrote 256 buffers (1.6%); 0 WAL file(s) added, 0 removed, 0 recycled; write=25.783 s, sync=0.002 s, total=25.787 s; sync files=11, longest=0.001 s, average=0.001 s; distance=453 kB, estimate=453 kB
